@@ -11,6 +11,7 @@ import { siteConfig } from "@/config/site"
 import { cn } from "@/lib/utils"
 
 import { Analytics } from "@/components/layout/analytics"
+import { Glitchtip } from "@/components/layout/glitchtip"
 import { LayoutWrapper } from "@/components/layout/layout-wrapper"
 import { TailwindIndicator } from "@/components/layout/tailwind-indicator"
 import { Toaster } from "@/components/ui/toaster"
@@ -102,7 +103,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
       </head>
       <body
         className={cn(
-          "bg-background min-h-screen font-sans antialiased",
+          "min-h-screen bg-background font-sans antialiased",
           fontSans.variable,
           fontHeading.variable
         )}
@@ -110,6 +111,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
         <LayoutWrapper>
           {children}
           <Analytics />
+          <Glitchtip />
           <Toaster />
           <TailwindIndicator />
         </LayoutWrapper>
